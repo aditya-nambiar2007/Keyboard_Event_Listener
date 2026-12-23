@@ -75,20 +75,20 @@ int main(int argc, char *argv[])
 
     const auto printBorder = []()
     {
-        std::cout << '+' << std::string(22, '-')
+        std::cout << '+' << std::string(30, '-')
                   << '+' << std::string(42, '-')
                   << '+' << std::string(92, '-') << "+\n";
     };
 
     printBorder();
-    std::cout << "| " << std::left << std::setw(20) << "SHORTCUT"
+    std::cout << "| " << std::left << std::setw(28) << "SHORTCUT"
               << " | " << std::setw(40) << "PROGRAM NAME"
               << " | " << std::setw(90) << "PROGRAM" << " |\n";
     printBorder();
 
     for (const Shortcut &shortcut : shortcuts)
     {
-        std::cout << "| " << std::left << std::setw(20) << shortcut.shortcut
+        std::cout << "| " << std::left << std::setw(28) << shortcut.shortcut
                   << " | " << std::setw(40) << shortcut.programName
                   << " | " << std::setw(90) << shortcut.exe_path_or_command
                   << " |\n";

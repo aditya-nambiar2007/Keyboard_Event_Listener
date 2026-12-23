@@ -5,6 +5,7 @@
 #include <string>
 #include "./keys.hpp"
 #include "./sqlite.hpp"
+#include "./control_keys.h"
 std::unordered_map<std::string, std::pair<std::string, std::string>> shortcuts;
 
 void spawn(const std::string &command)
@@ -79,14 +80,14 @@ int main()
             (GetAsyncKeyState(VK_MENU) & 0x8000) != 0;
 
         bool esc =
-            (GetAsyncKeyState(VK_ESCAPE) & 0x8000) != 0;
+            (GetAsyncKeyState(EXIT) & 0x8000) != 0;
 
         if (ctrl && shift && alt && esc)
         {
             std::cout << "Ending daemon...\n";
             break;
         }
-        if (ctrl && shift && alt && isKeyPressed(VK_MEDIA_PLAY_PAUSE))
+        if (ctrl && shift && alt && isKeyPressed(TOGGLE))
         {
             std::cout << "Daemon is now " << (!paused ? "PAUSED" : "RESUMED") << '\n';
             paused = !paused;

@@ -1,0 +1,2 @@
+#define TOGGLE VK_MEDIA_PLAY_PAUSE
+#define EXIT VK_ESCAPE
