@@ -14,7 +14,7 @@ void spawn(const std::string &command)
     si.cb = sizeof(si);
 
     PROCESS_INFORMATION pi{};
-    std::string cmd = "cmd " + command;
+    std::string cmd = command;
     if (CreateProcessA(nullptr, cmd.data(), nullptr, nullptr, FALSE, CREATE_NEW_CONSOLE, nullptr, nullptr, &si, &pi))
     {
         CloseHandle(pi.hThread);
