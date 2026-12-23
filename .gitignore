@@ -1,0 +1,46 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic & Static libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+
+# Debug & Linker files
+*.d
+*.ilk
+*.pdb
+*.dwo
+*.dSYM/
+
+# Build directories
+[Bb]uild/
+[Bb]uild-*/
+cmake-build-*/
+bin/
+obj/
+
+#editor config files
+.vscode
+
+#database files
+*.db
+*.sqlite
+*.sqlite3
