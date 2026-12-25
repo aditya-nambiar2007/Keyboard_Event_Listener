@@ -84,11 +84,14 @@ int main()
 
         if (ctrl && shift && alt && esc)
         {
+            Beep(END_BEEP_FREQ, END_BEEP_DUR);
             std::cout << "Ending daemon...\n";
             break;
         }
         if (ctrl && shift && alt && isKeyPressed(TOGGLE))
         {
+            if(!paused)Beep(PAUSE_BEEP_FREQ, PAUSE_BEEP_DUR);
+            else Beep(RESUME_BEEP_FREQ, RESUME_BEEP_DUR);
             std::cout << "Daemon is now " << (!paused ? "PAUSED" : "RESUMED") << '\n';
             paused = !paused;
         }

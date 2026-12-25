@@ -62,5 +62,6 @@ keypress.exe
 ```
 
 Hold `CTRL+SHIFT+ALT` and press `EXIT` (`ESC`) to quit, or `TOGGLE` (`MEDIA_PLAY_PAUSE`) to pause/resume shortcut handling.
+Different beeps indicate pausing, resuming, and shutting down.
 
 The database file, `shortcuts.db`, is created in the current working directory.
